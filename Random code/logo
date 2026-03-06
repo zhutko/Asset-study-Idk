@@ -1,0 +1,115 @@
+1. Navigasi & Umum
+
+fa-home: Ikon rumah (untuk menu Beranda).
+
+fa-search: Ikon kaca pembesar (untuk kolom pencarian).
+
+fa-user: Ikon orang (untuk profil pengguna).
+
+fa-cog atau fa-gear: Ikon roda gigi (untuk pengaturan/settings).
+
+fa-bell: Ikon lonceng (untuk notifikasi).
+
+
+2. Hiburan & Film
+
+fa-play: Tombol putar video.
+
+fa-pause: Tombol jeda.
+
+fa-ticket-alt: Ikon tiket bioskop.
+
+fa-video: Ikon kamera video.
+
+fa-tv: Ikon layar televisi.
+
+fa-star: Ikon bintang (untuk rating).
+
+
+3. Media Sosial (Gunakan awalan fab bukan fas)
+Khusus untuk logo perusahaan atau media sosial, kelasnya biasanya menggunakan fab (Font Awesome Brands):
+
+fab fa-youtube: Logo YouTube.
+
+fab fa-instagram: Logo Instagram.
+
+fab fa-tiktok: Logo TikTok.
+
+fab fa-facebook: Logo Facebook.
+
+fab fa-whatsapp: Logo WhatsApp.
+
+
+4. Interaksi Pengguna
+
+fa-heart: Ikon hati (untuk daftar favorit).
+
+fa-share-alt: Ikon bagikan.
+
+fa-download: Ikon unduh.
+
+fa-plus: Ikon tambah (untuk menambah ke "My List").
+
+
+5. Kategori Kontrol Video & Player
+
+fa-backward: Lompat ke belakang.
+
+fa-forward: Lompat ke depan.
+
+fa-step-backward: Kembali ke awal video.
+
+fa-step-forward: Lanjut ke video berikutnya.
+
+fa-volume-up: Ikon suara/volume keras.
+
+fa-volume-mute: Ikon membungkam suara (mute).
+
+fa-expand: Ikon untuk memperbesar layar (fullscreen).
+
+
+6. Kategori Navigasi & Konten
+
+fa-fire: Ikon api (biasanya untuk film yang sedang "Trending").
+
+fa-clock: Ikon jam (untuk film yang "Baru Rilis" atau "Tonton Nanti").
+
+fa-list: Ikon daftar (untuk kategori genre).
+
+fa-history: Ikon riwayat tontonan.
+
+fa-heart: Ikon hati (untuk daftar favorit/watchlist).
+
+
+7. Kategori Komunikasi & Akun
+
+fa-comment: Ikon percakapan (untuk bagian ulasan/komentar).
+
+fa-envelope: Ikon amplop (untuk kontak atau langganan newsletter).
+
+fa-user-check: Ikon pengguna terverifikasi.
+
+fa-sign-out-alt: Ikon untuk keluar (Log Out).
+
+fa-lock: Ikon gembok (untuk bagian privasi atau ganti password).
+
+
+8. Simbol Unik untuk Estetika
+fa-magic: Ikon tongkat sihir (bisa untuk genre "Fantasy").
+
+fa-ghost: Ikon hantu (untuk genre "Horror").
+
+fa-mask: Ikon topeng (untuk genre "Drama" atau "Thriller").
+
+fa-rocket: Ikon roket (untuk genre "Sci-Fi").
+
+fa-award: Ikon medali (untuk film pemenang penghargaan).
+
+dll: https://fontawesome.com/icons
+
+penulisan: 
+selalu diawali dengan fas(solid) far(reguler) fab(brands) diikuti dengan fa-namanya
+
+
+contoh di html
+<i class="fas fa-ticket-alt"></i>
